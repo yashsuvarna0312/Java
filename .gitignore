@@ -1,0 +1,9 @@
+*.class
+*.jar
+out/
+target/
+bin/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
